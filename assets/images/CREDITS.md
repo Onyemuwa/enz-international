@@ -45,14 +45,29 @@ That is a different claim, and not one to ship on a live company site. Set
 
 ## Equipment photos
 
-The product photographs on the equipment page (`concrete-block-paver-making-machine`,
-`animal-feed-pellet-line`, `pet-bottle-blow-moulding-line` and the other files named
-after a production line) are free-to-use stock chosen as stand-ins: from Pexels
-(Pexels License: free for commercial use, no attribution required) and, for
-`plastic-recycling-pelletizing-line`, a Wikimedia Commons file tagged public domain.
-The individual photographer for each was not recorded when they were chosen.
-They show a machine of that type, not a unit ENZ has inspected. Replace them with
-supplier or site photographs when you have them (see `_content/equipment.js`).
+The product photographs on the equipment page are real photographs of that type of machine or process, taken from Pexels (Pexels License: free for commercial use, no attribution required). The links below open each original; the photographer is named on that page. They show a machine of that type, not a unit ENZ has inspected. Replace them with supplier or site photographs when you have them (see `_content/equipment.js`).
+
+| File | Pexels photo |
+|---|---|
+| `aluminium-profile-extrusion-line.webp` | [pexels.com/photo/33369528](https://www.pexels.com/photo/33369528/) |
+| `sanitaryware-slip-casting-glazing-line.webp` | [pexels.com/photo/6611182](https://www.pexels.com/photo/6611182/) |
+| `animal-feed-pellet-line.webp` | [pexels.com/photo/15875194](https://www.pexels.com/photo/15875194/) |
+| `grain-milling-processing-line.webp` | [pexels.com/photo/2496592](https://www.pexels.com/photo/2496592/) |
+| `rice-maize-milling-line.webp` | [pexels.com/photo/5262428](https://www.pexels.com/photo/5262428/) |
+| `edible-oil-pressing-refining-line.webp` | [pexels.com/photo/28371338](https://www.pexels.com/photo/28371338/) |
+| `fruit-vegetable-processing-line.webp` | [pexels.com/photo/11679691](https://www.pexels.com/photo/11679691/) |
+| `dairy-processing-packaging-line.webp` | [pexels.com/photo/5953737](https://www.pexels.com/photo/5953737/) |
+| `corrugated-carton-production-line.webp` | [pexels.com/photo/31112254](https://www.pexels.com/photo/31112254/) |
+| `flexographic-printing-press.webp` | [pexels.com/photo/41088462](https://www.pexels.com/photo/41088462/) |
+| `pouch-sachet-forming-line.webp` | [pexels.com/photo/4820837](https://www.pexels.com/photo/4820837/) |
+| `household-plastics-production-line.webp` | [pexels.com/photo/15336632](https://www.pexels.com/photo/15336632/) |
+| `plastic-injection-moulding-machine.webp` | [pexels.com/photo/32972128](https://www.pexels.com/photo/32972128/) |
+| `plastic-recycling-pelletizing-line.webp` | [pexels.com/photo/39839944](https://www.pexels.com/photo/39839944/) |
+| `garment-cut-and-sew-production-line.webp` | [pexels.com/photo/31019572](https://www.pexels.com/photo/31019572/) |
+| `weaving-loom-line.webp` | [pexels.com/photo/18484117](https://www.pexels.com/photo/18484117/) |
+| `circular-flat-knitting-line.webp` | [pexels.com/photo/36872372](https://www.pexels.com/photo/36872372/) |
+
+Kept from the earlier selection (also real photographs of that kind of line, from Pexels): `concrete-block-paver-making-machine`, `gypsum-plasterboard-production-line`, `nonwoven-bag-pp-woven-sack-production-line` and `pet-bottle-blow-moulding-line`. The individual photographer for these four was not recorded when they were chosen.
 
 ## Photographs supplied by the founder
 

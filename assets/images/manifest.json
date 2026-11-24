@@ -1,43 +1,43 @@
 {
   "aluminium-profile-extrusion-line.webp": {
     "width": 1200,
-    "height": 800,
+    "height": 900,
     "variants": [
       {
         "w": 400,
         "file": "aluminium-profile-extrusion-line-400w.webp",
-        "kb": 32
+        "kb": 34
       },
       {
         "w": 800,
         "file": "aluminium-profile-extrusion-line-800w.webp",
-        "kb": 90
+        "kb": 103
       },
       {
         "w": 1200,
         "file": "aluminium-profile-extrusion-line-1200w.webp",
-        "kb": 187
+        "kb": 236
       }
     ]
   },
   "animal-feed-pellet-line.webp": {
     "width": 1200,
-    "height": 820,
+    "height": 900,
     "variants": [
       {
         "w": 400,
         "file": "animal-feed-pellet-line-400w.webp",
-        "kb": 37
+        "kb": 28
       },
       {
         "w": 800,
         "file": "animal-feed-pellet-line-800w.webp",
-        "kb": 104
+        "kb": 70
       },
       {
         "w": 1200,
         "file": "animal-feed-pellet-line-1200w.webp",
-        "kb": 228
+        "kb": 141
       }
     ]
   },
@@ -148,22 +148,22 @@
   },
   "circular-flat-knitting-line.webp": {
     "width": 1200,
-    "height": 1600,
+    "height": 900,
     "variants": [
       {
         "w": 400,
         "file": "circular-flat-knitting-line-400w.webp",
-        "kb": 36
+        "kb": 14
       },
       {
         "w": 800,
         "file": "circular-flat-knitting-line-800w.webp",
-        "kb": 102
+        "kb": 35
       },
       {
         "w": 1200,
         "file": "circular-flat-knitting-line-1200w.webp",
-        "kb": 212
+        "kb": 68
       }
     ]
   },
@@ -295,22 +295,22 @@
   },
   "corrugated-carton-production-line.webp": {
     "width": 1200,
-    "height": 800,
+    "height": 900,
     "variants": [
       {
         "w": 400,
         "file": "corrugated-carton-production-line-400w.webp",
-        "kb": 16
+        "kb": 23
       },
       {
         "w": 800,
         "file": "corrugated-carton-production-line-800w.webp",
-        "kb": 43
+        "kb": 59
       },
       {
         "w": 1200,
         "file": "corrugated-carton-production-line-1200w.webp",
-        "kb": 86
+        "kb": 116
       }
     ]
   },
@@ -337,22 +337,22 @@
   },
   "dairy-processing-packaging-line.webp": {
     "width": 1200,
-    "height": 800,
+    "height": 900,
     "variants": [
       {
         "w": 400,
         "file": "dairy-processing-packaging-line-400w.webp",
-        "kb": 12
+        "kb": 9
       },
       {
         "w": 800,
         "file": "dairy-processing-packaging-line-800w.webp",
-        "kb": 33
+        "kb": 23
       },
       {
         "w": 1200,
         "file": "dairy-processing-packaging-line-1200w.webp",
-        "kb": 69
+        "kb": 45
       }
     ]
   },
@@ -400,7 +400,7 @@
   },
   "edible-oil-pressing-refining-line.webp": {
     "width": 1200,
-    "height": 1800,
+    "height": 900,
     "variants": [
       {
         "w": 400,
@@ -410,12 +410,12 @@
       {
         "w": 800,
         "file": "edible-oil-pressing-refining-line-800w.webp",
-        "kb": 29
+        "kb": 27
       },
       {
         "w": 1200,
         "file": "edible-oil-pressing-refining-line-1200w.webp",
-        "kb": 50
+        "kb": 46
       }
     ]
   },
@@ -463,43 +463,43 @@
   },
   "flexographic-printing-press.webp": {
     "width": 1200,
-    "height": 800,
+    "height": 900,
     "variants": [
       {
         "w": 400,
         "file": "flexographic-printing-press-400w.webp",
-        "kb": 11
+        "kb": 18
       },
       {
         "w": 800,
         "file": "flexographic-printing-press-800w.webp",
-        "kb": 27
+        "kb": 48
       },
       {
         "w": 1200,
         "file": "flexographic-printing-press-1200w.webp",
-        "kb": 47
+        "kb": 96
       }
     ]
   },
   "fruit-vegetable-processing-line.webp": {
     "width": 1200,
-    "height": 1800,
+    "height": 900,
     "variants": [
       {
         "w": 400,
         "file": "fruit-vegetable-processing-line-400w.webp",
-        "kb": 34
+        "kb": 18
       },
       {
         "w": 800,
         "file": "fruit-vegetable-processing-line-800w.webp",
-        "kb": 90
+        "kb": 47
       },
       {
         "w": 1200,
         "file": "fruit-vegetable-processing-line-1200w.webp",
-        "kb": 191
+        "kb": 96
       }
     ]
   },
@@ -526,22 +526,22 @@
   },
   "garment-cut-and-sew-production-line.webp": {
     "width": 1200,
-    "height": 675,
+    "height": 900,
     "variants": [
       {
         "w": 400,
         "file": "garment-cut-and-sew-production-line-400w.webp",
-        "kb": 10
+        "kb": 29
       },
       {
         "w": 800,
         "file": "garment-cut-and-sew-production-line-800w.webp",
-        "kb": 24
+        "kb": 78
       },
       {
         "w": 1200,
         "file": "garment-cut-and-sew-production-line-1200w.webp",
-        "kb": 41
+        "kb": 159
       }
     ]
   },
@@ -568,22 +568,22 @@
   },
   "grain-milling-processing-line.webp": {
     "width": 1200,
-    "height": 1600,
+    "height": 900,
     "variants": [
       {
         "w": 400,
         "file": "grain-milling-processing-line-400w.webp",
-        "kb": 26
+        "kb": 16
       },
       {
         "w": 800,
         "file": "grain-milling-processing-line-800w.webp",
-        "kb": 95
+        "kb": 50
       },
       {
         "w": 1200,
         "file": "grain-milling-processing-line-1200w.webp",
-        "kb": 247
+        "kb": 126
       }
     ]
   },
@@ -662,22 +662,22 @@
   },
   "household-plastics-production-line.webp": {
     "width": 1200,
-    "height": 800,
+    "height": 900,
     "variants": [
       {
         "w": 400,
         "file": "household-plastics-production-line-400w.webp",
-        "kb": 5
+        "kb": 4
       },
       {
         "w": 800,
         "file": "household-plastics-production-line-800w.webp",
-        "kb": 11
+        "kb": 8
       },
       {
         "w": 1200,
         "file": "household-plastics-production-line-1200w.webp",
-        "kb": 20
+        "kb": 15
       }
     ]
   },
@@ -941,64 +941,64 @@
   },
   "plastic-injection-moulding-machine.webp": {
     "width": 1200,
-    "height": 1800,
+    "height": 900,
     "variants": [
       {
         "w": 400,
         "file": "plastic-injection-moulding-machine-400w.webp",
-        "kb": 32
+        "kb": 10
       },
       {
         "w": 800,
         "file": "plastic-injection-moulding-machine-800w.webp",
-        "kb": 81
+        "kb": 25
       },
       {
         "w": 1200,
         "file": "plastic-injection-moulding-machine-1200w.webp",
-        "kb": 151
+        "kb": 47
       }
     ]
   },
   "plastic-recycling-pelletizing-line.webp": {
     "width": 1200,
-    "height": 798,
+    "height": 900,
     "variants": [
       {
         "w": 400,
         "file": "plastic-recycling-pelletizing-line-400w.webp",
-        "kb": 32
+        "kb": 27
       },
       {
         "w": 800,
         "file": "plastic-recycling-pelletizing-line-800w.webp",
-        "kb": 93
+        "kb": 88
       },
       {
         "w": 1200,
         "file": "plastic-recycling-pelletizing-line-1200w.webp",
-        "kb": 202
+        "kb": 210
       }
     ]
   },
   "pouch-sachet-forming-line.webp": {
     "width": 1200,
-    "height": 800,
+    "height": 900,
     "variants": [
       {
         "w": 400,
         "file": "pouch-sachet-forming-line-400w.webp",
-        "kb": 11
+        "kb": 15
       },
       {
         "w": 800,
         "file": "pouch-sachet-forming-line-800w.webp",
-        "kb": 28
+        "kb": 35
       },
       {
         "w": 1200,
         "file": "pouch-sachet-forming-line-1200w.webp",
-        "kb": 51
+        "kb": 97
       }
     ]
   },
@@ -1067,43 +1067,43 @@
   },
   "rice-maize-milling-line.webp": {
     "width": 1200,
-    "height": 835,
+    "height": 900,
     "variants": [
       {
         "w": 400,
         "file": "rice-maize-milling-line-400w.webp",
-        "kb": 15
+        "kb": 22
       },
       {
         "w": 800,
         "file": "rice-maize-milling-line-800w.webp",
-        "kb": 46
+        "kb": 60
       },
       {
         "w": 1200,
         "file": "rice-maize-milling-line-1200w.webp",
-        "kb": 115
+        "kb": 130
       }
     ]
   },
   "sanitaryware-slip-casting-glazing-line.webp": {
     "width": 1200,
-    "height": 800,
+    "height": 900,
     "variants": [
       {
         "w": 400,
         "file": "sanitaryware-slip-casting-glazing-line-400w.webp",
-        "kb": 7
+        "kb": 11
       },
       {
         "w": 800,
         "file": "sanitaryware-slip-casting-glazing-line-800w.webp",
-        "kb": 16
+        "kb": 25
       },
       {
         "w": 1200,
         "file": "sanitaryware-slip-casting-glazing-line-1200w.webp",
-        "kb": 27
+        "kb": 43
       }
     ]
   },
@@ -1298,7 +1298,7 @@
   },
   "weaving-loom-line.webp": {
     "width": 1200,
-    "height": 800,
+    "height": 900,
     "variants": [
       {
         "w": 400,
@@ -1308,12 +1308,12 @@
       {
         "w": 800,
         "file": "weaving-loom-line-800w.webp",
-        "kb": 63
+        "kb": 68
       },
       {
         "w": 1200,
         "file": "weaving-loom-line-1200w.webp",
-        "kb": 127
+        "kb": 148
       }
     ]
   },
