@@ -52,7 +52,7 @@ export function homePage(lang) {
     <div class="${SHELL}">
       <div class="rh-grid">
         <div>
-          <h1 class="rh-title">The right factory.<br /><em>The right result.</em></h1>
+          <h1 class="rh-title">Sourcing from China,<br /><em>inspected before it ships.</em></h1>
           <p class="rh-lead">We help ambitious businesses buy from China with clarity: the right supplier, quality checked before shipment, and one accountable lead from first brief to final delivery.</p>
           <div class="rh-actions">
             <a href="contact.html#contact-form" class="${BTN_PRIMARY} btn-lg">Start a conversation ${icon('chevronRight', 'w-4 h-4 btn-arrow')}</a>
@@ -60,8 +60,8 @@ export function homePage(lang) {
           </div>
         </div>
         <div class="rh-visual">
-          ${media('hero', { ratio: '4-3', eager: true, sizes: '(min-width: 900px) 48vw, 100vw' })}
-          <div class="rh-tag"><strong>Brief to delivery</strong>Supplier shortlist, inspection and freight, handled by one team.</div>
+          ${media({ src: 'visit-factory-floor.webp', file: 'visit-factory-floor.webp', alt: 'Six people in safety helmets standing inside a heavy-machinery factory on a supplier visit in China' }, { ratio: '4-3', eager: true, sizes: '(min-width: 900px) 48vw, 100vw' })}
+          <div class="rh-tag"><strong>On a supplier visit</strong>A heavy-machinery factory in China.</div>
         </div>
       </div>
     </div>
@@ -102,7 +102,7 @@ export function homePage(lang) {
           <ul class="rp-list">
             ${sv.points.map((pt) => `<li>${icon('check', '')}<span>${pt}</span></li>`).join('')}
           </ul>
-          <span class="rp-link">${t(lang, 'ctaLearnMore')} →</span>
+          <span class="rp-link">${t(lang, 'ctaLearnMore')}</span>
         </a>`;
           })
           .join('')}
@@ -189,6 +189,21 @@ export function homePage(lang) {
   ${testimonialsSlot(lang)}
 
 
+  <!-- FAQ: the same four questions are in the FAQPage schema below, so what a
+       search engine reads is what a visitor can open and read. -->
+  <section class="section bg-white">
+    <div class="${SHELL} max-w-3xl">
+      <h2 class="r-title">Questions buyers ask first</h2>
+      <div class="home-faq">
+        ${faqs.slice(0, 4).map((f) => `<details>
+          <summary>${f.question}</summary>
+          <p>${f.answer}</p>
+        </details>`).join('')}
+      </div>
+      <a href="faq.html" class="r-more text-link">All questions about China sourcing</a>
+    </div>
+  </section>
+
   ${closingCta(lang)}`;
 
   // @graph so one script can carry several entity types.
@@ -211,6 +226,14 @@ export function homePage(lang) {
         email: CONTACT_EMAIL,
         address: { '@type': 'PostalAddress', streetAddress: 'Unit 409-1, No. 4-6 Chuangjia Road, Baiyun District', addressLocality: 'Guangzhou', addressRegion: 'Guangdong', addressCountry: 'CN' },
         areaServed: regions.map((r) => r.name),
+      },
+      {
+        '@type': 'FAQPage',
+        mainEntity: faqs.slice(0, 4).map((f) => ({
+          '@type': 'Question',
+          name: f.question,
+          acceptedAnswer: { '@type': 'Answer', text: f.answer },
+        })),
       },
     ],
   };
@@ -259,8 +282,8 @@ export function aboutPage(lang) {
         </div>
       </div>
       <div class="lg:col-span-5 about-hero-visual">
-        ${media('about', { ratio: '4-3', className: 'about-hero-image', eager: true })}
-        <div class="about-hero-note"><span class="status-dot status-done">${icon('check', 'w-3.5 h-3.5')}</span><span><strong>On a supplier visit</strong><small>Factory floor, China</small></span></div>
+        ${media('about', { ratio: '4-5', className: 'about-hero-image', eager: true })}
+        <div class="about-hero-note"><span class="status-dot status-done">${icon('check', 'w-3.5 h-3.5')}</span><span><strong>At a supplier's head office</strong><small>Guangzhou region, China</small></span></div>
       </div>
     </div>
   </section>
@@ -459,7 +482,7 @@ export function marketsPage(lang) {
       (m, idx) => `
     <section id="market-${m.slug}" class="section scroll-mt-24 ${idx % 2 === 0 ? 'bg-white' : 'bg-gray-bg'}">
       <div class="shell max-w-3xl text-center">
-        <span class="pill">${m.region} · ${m.fullName || m.name}</span>
+        <span class="pill">${m.fullName || m.name}</span>
         <h2 class="h2-section mt-5">${m.heroLine}</h2>
         <p class="text-slate mt-5 leading-relaxed">${m.intro}</p>
         <div class="mt-7 flex flex-wrap gap-3 justify-center">

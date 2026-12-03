@@ -1735,3 +1735,49 @@ h1, h2, .h1-display, .h2-section {
 
 /* Links inside running text are underlined: colour alone is not enough of a cue. */
 p a:not(.btn):not(.link-arrow), li > a.text-brand, td a:not(.btn) { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+
+
+/* ==========================================================================
+   DESIGN PASS: remove template chrome
+   - no tracked-out all-caps labels above headings (they only repeated the heading)
+   - no arrow glyphs on buttons and links, no monospace data labels
+   - section titles are real headlines, left-aligned with a short gold rule
+   - the "what you can hold us to" row is open columns, not four boxed cards
+   ========================================================================== */
+.eyebrow { display: none; }
+.btn .btn-arrow, .link-arrow svg { display: none; }
+.mono-tag, .landing-hero-route { font-family: inherit; letter-spacing: 0; text-transform: none; }
+
+.r-title {
+  text-align: left; font-family: var(--font-display); text-transform: uppercase; color: var(--navy);
+  font-size: clamp(2.25rem, 4.8vw, 3.5rem); font-weight: 700; letter-spacing: .005em; line-height: 1;
+}
+.r-title::before { content: ''; display: block; width: 3rem; height: 4px; margin-bottom: 1.125rem; background: var(--gold); }
+.r-sub { text-align: left; margin: 1rem 0 0; max-width: 38rem; }
+.r-more { margin: 2rem 0 0; }
+.text-link { color: var(--gold-dark); font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+.text-link:hover { color: var(--navy); }
+
+.rp:hover, .rt:hover { transform: none; box-shadow: none; }
+.rp:hover .rp-title, .rt:hover .rt-label span { text-decoration: underline; text-underline-offset: 3px; }
+.rp-link { text-decoration: underline; text-underline-offset: 4px; }
+
+.rw-grid { gap: 0; }
+.rw { text-align: left; background: transparent; border: 0; border-top: 1px solid #D9D1C2; border-radius: 0; padding: 1.5rem 1.5rem 1.5rem 0; }
+.rw svg { margin-inline: 0; }
+@media (min-width: 1000px) {
+  .rw { border-top: 0; border-left: 1px solid #D9D1C2; padding: .5rem 1.5rem; }
+  .rw:first-child { border-left: 0; padding-left: 0; }
+}
+
+.home-faq { margin-top: 2rem; border-top: 1px solid #D9D1C2; }
+.home-faq details { border-bottom: 1px solid #D9D1C2; }
+.home-faq summary { position: relative; cursor: pointer; list-style: none; padding: 1.125rem 2.5rem 1.125rem 0; font-weight: 700; }
+.home-faq summary::-webkit-details-marker { display: none; }
+.home-faq summary::after { content: '+'; position: absolute; right: .25rem; top: .9rem; font-size: 1.5rem; line-height: 1; color: var(--gold-dark); }
+.home-faq details[open] summary::after { content: '\2212'; }
+.home-faq summary:focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; }
+.home-faq p { margin: 0 0 1.25rem; max-width: 62ch; color: #5A6A75; line-height: 1.7; }
+
+/* Card labels are plain words, not tracked capitals. */
+.rp-label { font-size: .8125rem; letter-spacing: 0; text-transform: none; font-weight: 700; }

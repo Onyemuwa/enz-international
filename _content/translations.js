@@ -138,7 +138,7 @@ const dict = {
     navMarkets: 'Markets',
     navMore: 'More',
     skipToContent: 'Skip to main content',
-    marketsTitle: 'Markets We Serve',
+    marketsTitle: 'China sourcing for Tanzania, Kenya, the DRC, the US and the UK',
     marketsSubtitle: "Local presence, backed by our sourcing hub in China — pick your market to see how we can help.",
     marketPageBackToMarkets: 'All markets',
 
@@ -162,7 +162,7 @@ const dict = {
     trustCert: 'Certifications on request',
 
     // Services (home summary)
-    servicesTitle: 'Our Core Services',
+    servicesTitle: 'China sourcing, quality control and factory setup',
     servicesSubtitle: 'Three integrated service lines that take you from first shipment to full production.',
     service1: 'Global Sourcing & Commodities Trading',
     service1Desc: 'Direct access to vetted Chinese manufacturers, quality control, and commodity procurement.',
@@ -174,7 +174,7 @@ const dict = {
     tabFactory: 'Factory Setup',
 
     // About / stats
-    aboutTitle: 'Driving Global Trade & Industrial Growth',
+    aboutTitle: 'China sourcing and inspection, run by one accountable team',
     aboutDesc:
       'ENZ INTERNATIONAL bridges the gap between global demand and Chinese manufacturing excellence. We provide end-to-end sourcing and industrial-setup support that helps businesses scale, de-risk procurement, and enter new markets with confidence.',
     statsTitle: 'Our Impact in Numbers',
@@ -219,7 +219,7 @@ const dict = {
     footprintHubsLabel: 'Operational hubs',
 
     // Insights
-    insightsTitle: 'Industry Insights',
+    insightsTitle: 'China sourcing insights and buyer guides',
     insightsSubtitle: 'Practical guidance on sourcing, factory setup, and trading across China and emerging markets.',
     insightsBackToList: 'Back to Insights',
     insightsPublished: 'Published',
@@ -261,7 +261,7 @@ const dict = {
     // Portal
 
     // Contact
-    contactTitle: 'Contact & Booking',
+    contactTitle: 'Contact our China sourcing team',
     contactSubtitle: "Reach our team directly, or book a consultation and we'll take it from there.",
     contactDetailsTitle: 'Contact Details',
     contactAddress: 'Chuangjia International (创加国际)<br>Unit 409-1, No. 4-6 Chuangjia Road, Baiyun District, Guangzhou, Guangdong, China',

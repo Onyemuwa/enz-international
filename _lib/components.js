@@ -185,7 +185,7 @@ export function founderSection(lang, { compact = false } = {}) {
   const meta = `
           <div class="mt-5">
             <p class="font-semibold text-ink">${founder.name}</p>
-            <p class="text-sm text-slate mt-0.5">${founder.role}${founder.location ? ` · ${founder.location}` : ''}</p>
+            <p class="text-sm text-slate mt-0.5">${founder.role}${founder.location ? `, ${founder.location}` : ''}</p>
             ${founder.linkedin ? `<a href="${founder.linkedin}" target="_blank" rel="noopener noreferrer" class="link-arrow text-sm mt-3">LinkedIn ${icon('chevronRight', 'w-4 h-4')}</a>` : ''}
           </div>`;
 
@@ -284,30 +284,21 @@ export function testimonialsSlot(lang) {
 // pipeline (/en/feedback/ -> admin approval), never in a caption.
 const GROUND_PHOTOS = {
   meeting: { src: 'visit-supplier-meeting.webp', alt: 'Two men shaking hands at a desk in a supplier’s office in China, one giving a thumbs-up' },
-  floor: { src: 'visit-factory-floor.webp', alt: 'Six people in safety helmets standing in a heavy-machinery factory hall on a supplier visit' },
-  office: { src: 'visit-supplier-office.webp', alt: 'Three people posing in front of a company logo wall in a supplier’s head office in China' },
 };
 
 export function onTheGroundSection(lang) {
-  const fig = (photo, ratio, caption, sizes) => `
-        <figure class="m-0">
-          ${media(photo, { ratio, sizes })}
-          <figcaption class="text-sm text-slate mt-3">${caption}</figcaption>
-        </figure>`;
   return `
   <section class="section bg-gray-bg" id="on-the-ground">
     <div class="${SHELL}">
-      <div class="grid lg:grid-cols-2 gap-10 lg:gap-14 items-center">
+      <div class="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
         <div>
-          <p class="${EYEBROW}">On the ground</p>
-          <h2 class="${H2} mt-3">We go to the factory, not just the catalogue</h2>
-          <p class="${LEAD} mt-5">Supplier visits are part of how we verify who you are buying from. These photos are from meetings and factory visits in China, where the licence, the production line and the people are checked in person.</p>
+          <h2 class="h2-section">We go to the factory, not just the catalogue</h2>
+          <p class="${LEAD} mt-5">Visiting suppliers is part of how we check who you are buying from. We look at the licence, the production line and the people in person, then tell you what we saw.</p>
         </div>
-        ${fig(GROUND_PHOTOS.meeting, '4-3', 'Meeting a supplier face to face at their office.', '(min-width: 1024px) 45vw, 100vw')}
-      </div>
-      <div class="grid md:grid-cols-3 gap-5 mt-10 lg:mt-14">
-        <div class="md:col-span-2">${fig(GROUND_PHOTOS.floor, '16-10', 'Walking a heavy-machinery factory floor with the supplier’s team.', '(min-width: 1024px) 60vw, 100vw')}</div>
-        <div>${fig(GROUND_PHOTOS.office, '4-5', 'At a supplier’s head office.', '(min-width: 1024px) 30vw, 100vw')}</div>
+        <figure class="m-0">
+          ${media(GROUND_PHOTOS.meeting, { ratio: '4-3', sizes: '(min-width: 1024px) 45vw, 100vw' })}
+          <figcaption class="text-sm text-slate mt-3">Meeting a supplier face to face at their office.</figcaption>
+        </figure>
       </div>
     </div>
   </section>`;

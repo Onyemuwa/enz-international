@@ -113,6 +113,39 @@ export const seoDescriptions = {
     'A China sourcing partner for UK importers and brands: supplier vetting, quality inspection, freight forwarding and supply-chain diversification, from London.',
 };
 
+// <title> copy, separate from each page's visible heading for the same reason
+// as the descriptions above: a heading is written to sit on the page, a title
+// is written to be matched against what someone typed. Keyword first, brand last
+// (page-shell.js adds " | ENZ INTERNATIONAL" or " | ENZ" only if it fits in 60).
+export const seoTitles = {
+  'about.html': 'About Us: China Sourcing & Inspection Team',
+  'services.html': 'China Sourcing, QC & Factory Setup Services',
+  'markets.html': 'China Sourcing for East Africa, DRC, US & UK',
+  'contact.html': 'Contact a China Sourcing Agent in Guangzhou',
+  'careers.html': 'Careers in China Sourcing & Quality Control',
+  'equipment.html': 'Production Lines & Machinery from China',
+  'industries.html': 'China Sourcing by Industry: Food, Building, Packaging',
+  'process.html': 'How China Sourcing Works: 5 Steps to Delivery',
+  'quality-control.html': 'China Quality Control: 4 Inspection Stages',
+  'logistics.html': 'China Freight, Incoterms & Customs Guide',
+  'faq.html': 'China Sourcing FAQ: Suppliers, QC and Freight',
+  'resources.html': "China Sourcing Buyer's Guide & Checklists",
+  'pricing.html': 'China Sourcing Costs & Engagement Models',
+  'insights.html': 'China Sourcing & Trade Insights',
+  'sourcing.html': 'China Sourcing Agent & Commodity Trading',
+  'factory-setup.html': 'Turnkey Factory Setup with China Machinery',
+  'market-entry.html': 'China Market Entry & Expansion Support',
+  'tanzania.html': 'China Sourcing Agent in Tanzania',
+  'kenya.html': 'China Sourcing Agent in Kenya',
+  'drc.html': 'China Sourcing Agent in the DRC',
+  'uk.html': 'China Sourcing Agent for UK Importers',
+  'usa.html': 'China Sourcing Agent for US Importers',
+};
+
+export function seoTitleFor(page, fallback) {
+  return seoTitles[page] || fallback;
+}
+
 /** Falls back to the page's own subtitle when no SERP copy is written yet. */
 export function seoDescriptionFor(page, fallback) {
   return seoDescriptions[page] || fallback;

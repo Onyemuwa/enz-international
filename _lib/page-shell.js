@@ -16,7 +16,7 @@ import { media } from './components.js';
 import { headerHTML, footerHTML, whatsappButtonHTML, breadcrumbsHTML, breadcrumbJsonLd } from './chrome.js';
 import { SUPPORTED_LANGUAGES, LOCALE_MAP } from '../_content/translations.js';
 import { regions } from '../_content/regions.js';
-import { seoDescriptionFor } from '../_content/seo.js';
+import { seoDescriptionFor, seoTitleFor } from '../_content/seo.js';
 import { sameAs, twitterHandle } from '../_content/social.js';
 import { images } from '../_content/images.js';
 import { timelines, glossary } from '../_content/pages2.js';
@@ -45,6 +45,7 @@ export function seoHead({ lang, title, description, page, jsonLd, robots }) {
   // and the subtitle is only the fallback. Reusing the subtitle left Google
   // 40-90 unused characters, which it filled by scraping the page instead.
   description = clampDescription(seoDescriptionFor(page, description));
+  title = seoTitleFor(page, title);
   const canonical = `${SITE_URL}/${urlPath(lang, page)}`;
   const alternates = SUPPORTED_LANGUAGES.map((l) => `<link rel="alternate" hreflang="${l}" href="${SITE_URL}/${urlPath(l, page)}" />`).join('\n    ');
   // Google renders roughly 60 characters of a <title> before truncating, and

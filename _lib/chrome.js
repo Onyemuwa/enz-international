@@ -243,7 +243,7 @@ export function footerHTML(lang, currentPage) {
     <!-- Bottom bar: attribution left, hubs centre, language right. -->
     <div class="${SHELL} py-6 border-t border-line flex flex-col md:flex-row items-center justify-between gap-5 text-xs text-slate">
       <p class="order-2 md:order-1">&copy; <span data-current-year>${new Date().getFullYear()}</span> ENZ INTERNATIONAL. ${t(lang, 'footerRights')}</p>
-      <p class="order-3 md:order-2 hidden lg:flex items-center gap-2">${icon('mapPin', 'w-3.5 h-3.5')}<span>${hubs.join(' · ')}</span></p>
+      <p class="order-3 md:order-2 hidden lg:flex items-center gap-2">${icon('mapPin', 'w-3.5 h-3.5')}<span>${hubs.join(', ')}</span></p>
       <div class="order-1 md:order-3">${langSwitcher(lang, currentPage, { variant: 'dark', id: 'lang-footer' })}</div>
     </div>
   </footer>`;

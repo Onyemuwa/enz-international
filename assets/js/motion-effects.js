@@ -96,41 +96,8 @@
     setTimeout(showFinal, 2600);
   });
 
-  // -------------------------------------------------------------------------
-  // 2. Entrance reveals
-  // -------------------------------------------------------------------------
-  // Applied to whole groups, staggered by index, so a grid arrives as one
-  // gesture instead of twelve unrelated pops. The hide happens inside the
-  // observer callback — the latest possible moment — so an element that is
-  // never scrolled to is never hidden in the first place.
-  var groups = document.querySelectorAll('[data-reveal-group]');
-  groups.forEach(function (group) {
-    var children = Array.prototype.slice.call(group.children);
-    if (!children.length) return;
-
-    inView(
-      group,
-      function () {
-        children.forEach(function (child, i) {
-          claim(child);
-          child.style.opacity = '0';
-          child.style.transform = 'translateY(14px)';
-          animate(
-            child,
-            { opacity: [0, 1], transform: ['translateY(14px)', 'translateY(0px)'] },
-            { duration: 0.5, delay: Math.min(i * 0.06, 0.4), easing: SPRING }
-          ).finished.then(function () {
-            child.style.opacity = '';
-            child.style.transform = '';
-          }, function () {
-            child.style.opacity = '';
-            child.style.transform = '';
-          });
-        });
-      },
-      { amount: 0.15 }
-    );
-  });
+  // (Per-section entrance reveals were removed: one orchestrated moment, the
+  // checkpoint tracker below, lands better than a fade on every grid.)
 
   // -------------------------------------------------------------------------
   // 3. The checkpoint tracker
@@ -167,26 +134,5 @@
       tracker.classList.add('is-tracking');
     }, 4000);
   });
-
-  // -------------------------------------------------------------------------
-  // 4. Magnetic primary button
-  // -------------------------------------------------------------------------
-  // Transform only, so it can never move anything around it. Pointer-fine only
-  // — on a touch screen there is no cursor to lean toward, and the listeners
-  // would just be dead weight.
-  if (window.matchMedia('(pointer: fine)').matches) {
-    document.querySelectorAll('.btn-primary').forEach(function (btn) {
-      btn.classList.add('is-magnetic');
-      btn.addEventListener('mousemove', function (e) {
-        var r = btn.getBoundingClientRect();
-        var dx = (e.clientX - (r.left + r.width / 2)) / r.width;
-        var dy = (e.clientY - (r.top + r.height / 2)) / r.height;
-        btn.style.transform = 'translate(' + dx * 5 + 'px,' + dy * 4 + 'px)';
-      });
-      btn.addEventListener('mouseleave', function () {
-        btn.style.transform = '';
-      });
-    });
-  }
 
 })();
